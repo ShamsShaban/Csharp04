@@ -1,0 +1,15 @@
+D:\Tech.NET\C#_Day04\Assignment\Solution\Problems\Problems\bin\Debug\net5.0\Problems.exe
+D:\Tech.NET\C#_Day04\Assignment\Solution\Problems\Problems\bin\Debug\net5.0\Problems.deps.json
+D:\Tech.NET\C#_Day04\Assignment\Solution\Problems\Problems\bin\Debug\net5.0\Problems.runtimeconfig.json
+D:\Tech.NET\C#_Day04\Assignment\Solution\Problems\Problems\bin\Debug\net5.0\Problems.runtimeconfig.dev.json
+D:\Tech.NET\C#_Day04\Assignment\Solution\Problems\Problems\bin\Debug\net5.0\Problems.dll
+D:\Tech.NET\C#_Day04\Assignment\Solution\Problems\Problems\bin\Debug\net5.0\Problems.pdb
+D:\Tech.NET\C#_Day04\Assignment\Solution\Problems\Problems\obj\Debug\net5.0\Problems.GeneratedMSBuildEditorConfig.editorconfig
+D:\Tech.NET\C#_Day04\Assignment\Solution\Problems\Problems\obj\Debug\net5.0\Problems.AssemblyInfoInputs.cache
+D:\Tech.NET\C#_Day04\Assignment\Solution\Problems\Problems\obj\Debug\net5.0\Problems.AssemblyInfo.cs
+D:\Tech.NET\C#_Day04\Assignment\Solution\Problems\Problems\obj\Debug\net5.0\Problems.csproj.CoreCompileInputs.cache
+D:\Tech.NET\C#_Day04\Assignment\Solution\Problems\Problems\obj\Debug\net5.0\Problems.dll
+D:\Tech.NET\C#_Day04\Assignment\Solution\Problems\Problems\obj\Debug\net5.0\refint\Problems.dll
+D:\Tech.NET\C#_Day04\Assignment\Solution\Problems\Problems\obj\Debug\net5.0\Problems.pdb
+D:\Tech.NET\C#_Day04\Assignment\Solution\Problems\Problems\obj\Debug\net5.0\Problems.genruntimeconfig.cache
+D:\Tech.NET\C#_Day04\Assignment\Solution\Problems\Problems\obj\Debug\net5.0\ref\Problems.dll
